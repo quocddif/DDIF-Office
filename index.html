@@ -1741,6 +1741,22 @@
     @media (max-width: 1120px) {
       .guide-part-switcher { grid-template-columns: 1fr !important; }
     }
+    .btn-hero-portable {
+      justify-content: center;
+      height: auto;
+      min-height: 70px;
+      padding: 12px 20px;
+      background: #12304d;
+      border-color: #81c5e4;
+      box-shadow: none;
+    }
+    .btn-hero-portable:hover {
+      background: #194161;
+      box-shadow: 0 8px 24px rgba(10, 23, 42, 0.4);
+    }
+    .btn-hero-portable::after { content: none; }
+    .btn-hero-portable:focus-visible { outline: 2px solid #b6e6ff; outline-offset: 4px; }
+    .portable-download-note { margin: 0; color: #e2e8f0; font-size: 13px; }
   </style>
 </head>
 <body>
@@ -1861,6 +1877,15 @@
           </a>
 
           <!-- ĐÃ CẬP NHẬT CHÍNH XÁC 3 DÒNG THEO YÊU CẦU -->
+          <a href="https://github.com/quocddif/DDIF-Office/releases/download/v2.0-build128/DDIF_Office_v2.0_Build128_Portable_x64.zip" class="btn-hero-download btn-hero-portable">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8h18v12H3zM8 8V4h8v4M3 12h18m-11 0v2h4v-2"/></svg>
+            <div>
+              <strong>Tải bản Portable dùng ngay</strong>
+              <small>Build 128 · Windows x64 · ZIP 19,6 MB · Không cần cài DDIF Office</small>
+            </div>
+          </a>
+          <p class="portable-download-note">Giải nén file ZIP rồi mở DDIFOffice.exe. Máy cần có Microsoft Edge WebView2 Runtime.</p>
+
           <div class="hero-trust-pills">
             <span><b>✓</b> Chuẩn văn bản hành chính: Nghị định 30/2020/NĐ-CP Về công tác văn thư</span>
             <span><b>✓</b> Chuẩn Hướng dẫn 05-HD/VPTW năm 2026 Về thể thức và kỹ thuật trình bày văn bản của Đảng </span>
